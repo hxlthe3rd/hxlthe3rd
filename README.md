@@ -1,7 +1,7 @@
 # About Me
 
 ### Hello there:)
-Hi! my name is **Tankoon** ,Some people also call me **Kla/Kyle**.
+Hi! my name is **Tankoon** ,Some people also call me **Kla/Kyle**. <br>
 I'm **Computer Sciance** 3rd year student from Thailand.
 
 ### Current Projects
