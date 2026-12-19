@@ -2,7 +2,7 @@
 
 ### Hello there:)
 Hi! my name is **Tankoon** ,Some people also call me **Kla/Kyle**.
-My major is **Computer Sciance** 3rd year student from Thailand.
+I'm **Computer Sciance** 3rd year student from Thailand.
 
 ### Current Projects
 - **Intrusion Prevention System (IPS)**
